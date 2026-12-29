@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/fusion_reactor_top",
+    "front": "nexusindustries:block/fusion_reactor_front",
+    "side": "nexusindustries:block/fusion_reactor"
+  }
+}

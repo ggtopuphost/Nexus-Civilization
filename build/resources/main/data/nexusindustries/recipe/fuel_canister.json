@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "PCP",
+    "PPP"
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "C": "minecraft:coal_block"
+  },
+  "result": {
+    "id": "nexusindustries:fuel_canister",
+    "count": 1
+  }
+}

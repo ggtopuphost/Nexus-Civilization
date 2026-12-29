@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/programmable_controller_top",
+    "front": "nexusindustries:block/programmable_controller_front",
+    "side": "nexusindustries:block/programmable_controller"
+  }
+}

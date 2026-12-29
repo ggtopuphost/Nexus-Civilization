@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/gravity_stabilizer_top",
+    "front": "nexusindustries:block/gravity_stabilizer_front",
+    "side": "nexusindustries:block/gravity_stabilizer"
+  }
+}

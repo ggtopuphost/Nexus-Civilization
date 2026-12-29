@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "RBR",
+    "PCP"
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "C": "minecraft:copper_ingot",
+    "R": "minecraft:redstone",
+    "B": "nexusindustries:machine_casing"
+  },
+  "result": {
+    "id": "nexusindustries:battery",
+    "count": 1
+  }
+}

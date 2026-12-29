@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QSQ",
+    "ACA",
+    "TDT"
+  ],
+  "key": {
+    "Q": "nexusindustries:quantum_chip",
+    "S": "nexusindustries:superconductor",
+    "A": "nexusindustries:advanced_computer",
+    "C": "nexusindustries:ai_core",
+    "T": "nexusindustries:titanium_ingot",
+    "D": "nexusindustries:data_storage"
+  },
+  "result": {
+    "id": "nexusindustries:advanced_research_computer",
+    "count": 1
+  }
+}

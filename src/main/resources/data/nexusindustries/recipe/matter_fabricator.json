@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SNS",
+    "QMQ",
+    "ECE"
+  ],
+  "key": {
+    "S": "nexusindustries:superconductor",
+    "N": "nexusindustries:nano_circuit",
+    "Q": "nexusindustries:quantum_processor",
+    "M": "nexusindustries:machine_casing",
+    "E": "nexusindustries:energy_storage_facility",
+    "C": "nexusindustries:fluid_tank"
+  },
+  "result": {
+    "id": "nexusindustries:matter_fabricator",
+    "count": 1
+  }
+}

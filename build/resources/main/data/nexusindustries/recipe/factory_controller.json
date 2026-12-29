@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "AMA",
+    "PCP"
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "C": "nexusindustries:basic_circuit",
+    "A": "nexusindustries:advanced_circuit",
+    "M": "nexusindustries:machine_casing"
+  },
+  "result": {
+    "id": "nexusindustries:factory_controller",
+    "count": 1
+  }
+}

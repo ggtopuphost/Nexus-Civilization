@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/matter_fabricator_top",
+    "front": "nexusindustries:block/matter_fabricator_front",
+    "side": "nexusindustries:block/matter_fabricator"
+  }
+}

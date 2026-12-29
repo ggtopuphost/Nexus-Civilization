@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/warp_gate_top",
+    "front": "nexusindustries:block/warp_gate_front",
+    "side": "nexusindustries:block/warp_gate"
+  }
+}

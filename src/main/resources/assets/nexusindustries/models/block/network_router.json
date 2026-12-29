@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/network_router_top",
+    "front": "nexusindustries:block/network_router_front",
+    "side": "nexusindustries:block/network_router"
+  }
+}

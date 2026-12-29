@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LCL",
+    "CGC",
+    "LCL"
+  ],
+  "key": {
+    "L": "nexusindustries:large_gear",
+    "C": "nexusindustries:machine_casing",
+    "G": "nexusindustries:gearbox"
+  },
+  "result": {
+    "id": "nexusindustries:large_gearbox",
+    "count": 1
+  }
+}

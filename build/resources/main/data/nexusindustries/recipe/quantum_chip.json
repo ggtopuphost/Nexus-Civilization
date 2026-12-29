@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SNS",
+    "QDQ",
+    "SNS"
+  ],
+  "key": {
+    "S": "nexusindustries:superconductor",
+    "N": "nexusindustries:nano_circuit",
+    "Q": "minecraft:quartz",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "nexusindustries:quantum_chip",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/nanotech_fabricator"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/nanotech_fabricator",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/nanotech_fabricator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/nanotech_fabricator",
+      "y": 270
+    }
+  }
+}

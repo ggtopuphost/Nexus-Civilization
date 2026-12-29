@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TAT",
+    "GCG",
+    "ADA"
+  ],
+  "key": {
+    "T": "nexusindustries:titanium_ingot",
+    "A": "nexusindustries:advanced_circuit",
+    "G": "minecraft:glass",
+    "C": "nexusindustries:industrial_computer",
+    "D": "nexusindustries:data_storage"
+  },
+  "result": {
+    "id": "nexusindustries:advanced_computer",
+    "count": 1
+  }
+}

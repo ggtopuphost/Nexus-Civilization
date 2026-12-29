@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "ACA",
+    "PMP"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "A": "nexusindustries:advanced_circuit",
+    "C": "nexusindustries:digital_display",
+    "P": "nexusindustries:steel_plate",
+    "M": "nexusindustries:machine_casing"
+  },
+  "result": {
+    "id": "nexusindustries:factory_control_panel",
+    "count": 1
+  }
+}

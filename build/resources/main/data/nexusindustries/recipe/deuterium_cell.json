@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IGI",
+    "GCG",
+    "IGI"
+  ],
+  "key": {
+    "I": "nexusindustries:titanium_plate",
+    "G": "minecraft:glass",
+    "C": "minecraft:blue_ice"
+  },
+  "result": {
+    "id": "nexusindustries:deuterium_cell",
+    "count": 1
+  }
+}

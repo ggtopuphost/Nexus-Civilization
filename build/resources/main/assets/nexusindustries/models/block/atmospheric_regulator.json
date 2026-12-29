@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/atmospheric_regulator_top",
+    "front": "nexusindustries:block/atmospheric_regulator_front",
+    "side": "nexusindustries:block/atmospheric_regulator"
+  }
+}

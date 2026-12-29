@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "PSP",
+    "PPP"
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "S": "nexusindustries:mechanical_shaft"
+  },
+  "result": {
+    "id": "nexusindustries:flywheel",
+    "count": 1
+  }
+}

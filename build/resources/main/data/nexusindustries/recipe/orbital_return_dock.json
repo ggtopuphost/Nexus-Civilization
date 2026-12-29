@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TBT",
+    "NEN",
+    "TTT"
+  ],
+  "key": {
+    "T": "nexusindustries:titanium_ingot",
+    "B": "minecraft:beacon",
+    "N": "nexusindustries:nano_circuit",
+    "E": "nexusindustries:thruster_module"
+  },
+  "result": {
+    "id": "nexusindustries:orbital_return_dock",
+    "count": 1
+  }
+}

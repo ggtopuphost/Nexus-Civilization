@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/power_connector"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/power_connector",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/power_connector",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/power_connector",
+      "y": 270
+    }
+  }
+}

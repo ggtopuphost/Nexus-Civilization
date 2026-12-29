@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " R ",
+    "ACA",
+    "PMP"
+  ],
+  "key": {
+    "R": "minecraft:lightning_rod",
+    "A": "nexusindustries:advanced_circuit",
+    "C": "nexusindustries:copper_coil",
+    "P": "nexusindustries:steel_plate",
+    "M": "nexusindustries:machine_casing"
+  },
+  "result": {
+    "id": "nexusindustries:network_router",
+    "count": 1
+  }
+}

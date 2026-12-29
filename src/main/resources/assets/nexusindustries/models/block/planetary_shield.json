@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/planetary_shield_top",
+    "front": "nexusindustries:block/planetary_shield_front",
+    "side": "nexusindustries:block/planetary_shield"
+  }
+}

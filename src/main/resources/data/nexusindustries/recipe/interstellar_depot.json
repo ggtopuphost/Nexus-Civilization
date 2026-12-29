@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SFS",
+    "QHQ",
+    "TTT"
+  ],
+  "key": {
+    "S": "nexusindustries:superconductor",
+    "F": "nexusindustries:storage_terminal",
+    "Q": "nexusindustries:quantum_chip",
+    "H": "nexusindustries:galactic_relay",
+    "T": "nexusindustries:titanium_ingot"
+  },
+  "result": {
+    "id": "nexusindustries:interstellar_depot",
+    "count": 1
+  }
+}

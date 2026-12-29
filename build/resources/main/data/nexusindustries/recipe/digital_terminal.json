@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "PCP",
+    " P "
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "P": "nexusindustries:steel_plate",
+    "C": "nexusindustries:basic_circuit"
+  },
+  "result": {
+    "id": "nexusindustries:digital_terminal",
+    "count": 1
+  }
+}

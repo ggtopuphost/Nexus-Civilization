@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PGP",
+    "CAC",
+    "PSP"
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "G": "minecraft:glass",
+    "C": "nexusindustries:basic_circuit",
+    "A": "nexusindustries:advanced_circuit",
+    "S": "nexusindustries:data_storage"
+  },
+  "result": {
+    "id": "nexusindustries:industrial_computer",
+    "count": 1
+  }
+}

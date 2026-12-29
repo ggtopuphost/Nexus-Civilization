@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/gearbox"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/gearbox",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/gearbox",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/gearbox",
+      "y": 270
+    }
+  }
+}

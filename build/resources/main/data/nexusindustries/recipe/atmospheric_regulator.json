@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FGF",
+    "NAN",
+    "TTT"
+  ],
+  "key": {
+    "F": "nexusindustries:fluid_tank",
+    "G": "minecraft:glass",
+    "N": "nexusindustries:nano_circuit",
+    "A": "nexusindustries:machine_casing",
+    "T": "nexusindustries:titanium_ingot"
+  },
+  "result": {
+    "id": "nexusindustries:atmospheric_regulator",
+    "count": 1
+  }
+}

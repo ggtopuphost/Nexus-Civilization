@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/transport_robot"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/transport_robot",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/transport_robot",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/transport_robot",
+      "y": 270
+    }
+  }
+}

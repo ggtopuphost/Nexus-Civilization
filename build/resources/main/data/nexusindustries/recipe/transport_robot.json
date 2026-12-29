@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "ARA",
+    "W W"
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "C": "minecraft:chest",
+    "A": "nexusindustries:advanced_circuit",
+    "R": "nexusindustries:robot_chassis",
+    "W": "nexusindustries:small_gear"
+  },
+  "result": {
+    "id": "nexusindustries:transport_robot",
+    "count": 1
+  }
+}

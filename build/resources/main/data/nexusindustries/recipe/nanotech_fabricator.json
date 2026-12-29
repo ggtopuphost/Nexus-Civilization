@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NTN",
+    "QMQ",
+    "SAS"
+  ],
+  "key": {
+    "N": "nexusindustries:nano_circuit",
+    "T": "nexusindustries:titanium_ingot",
+    "Q": "nexusindustries:quantum_chip",
+    "M": "nexusindustries:advanced_material_processor",
+    "S": "nexusindustries:superconductor",
+    "A": "nexusindustries:advanced_circuit"
+  },
+  "result": {
+    "id": "nexusindustries:nanotech_fabricator",
+    "count": 1
+  }
+}

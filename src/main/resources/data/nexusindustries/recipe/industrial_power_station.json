@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PEP",
+    "EFE",
+    "PTP"
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "E": "nexusindustries:electric_generator",
+    "F": "nexusindustries:fluid_tank",
+    "T": "nexusindustries:transformer"
+  },
+  "result": {
+    "id": "nexusindustries:industrial_power_station",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.nexusindustries.x.NexusSystemsTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-29T05:18:55.362Z" hostname="devbox" time="0.221">
+  <properties/>
+  <testcase name="roboticsAutoChargeAndCycle()" classname="com.nexusindustries.x.NexusSystemsTest" time="0.039"/>
+  <testcase name="machineCatalogHasUniqueIdsAndValidRecipes()" classname="com.nexusindustries.x.NexusSystemsTest" time="0.011"/>
+  <testcase name="fieldManualCatalogIsComplete()" classname="com.nexusindustries.x.NexusSystemsTest" time="0.008"/>
+  <testcase name="creatorEngineSimulationAndStrictCodec()" classname="com.nexusindustries.x.NexusSystemsTest" time="0.099"/>
+  <testcase name="researchTreeProgressionAndManualState()" classname="com.nexusindustries.x.NexusSystemsTest" time="0.003"/>
+  <testcase name="catalogContains50TechSystemsAnd10Tiers()" classname="com.nexusindustries.x.NexusSystemsTest" time="0.002"/>
+  <testcase name="reactorAutoScramProtectsCore()" classname="com.nexusindustries.x.NexusSystemsTest" time="0.002"/>
+  <testcase name="mechanicalClutchIsolatesBranch()" classname="com.nexusindustries.x.NexusSystemsTest" time="0.001"/>
+  <testcase name="electricalNetworkBalancesStoresAndTripsBreaker()" classname="com.nexusindustries.x.NexusSystemsTest" time="0.001"/>
+  <testcase name="fluidTankPreventsMixingAndDuplication()" classname="com.nexusindustries.x.NexusSystemsTest" time="0.003"/>
+  <testcase name="mechanicalNetworkGearRatiosAndOverstress()" classname="com.nexusindustries.x.NexusSystemsTest" time="0.002"/>
+  <testcase name="logicGatesAndSafeAutomationRules()" classname="com.nexusindustries.x.NexusSystemsTest" time="0.003"/>
+  <testcase name="spaceLaunchValidationAndMegastructures()" classname="com.nexusindustries.x.NexusSystemsTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

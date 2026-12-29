@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RCR",
+    "SGS",
+    "PPP"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "C": "nexusindustries:basic_circuit",
+    "S": "nexusindustries:mechanical_shaft",
+    "G": "nexusindustries:gearbox",
+    "P": "nexusindustries:steel_plate"
+  },
+  "result": {
+    "id": "nexusindustries:mechanical_controller",
+    "count": 1
+  }
+}

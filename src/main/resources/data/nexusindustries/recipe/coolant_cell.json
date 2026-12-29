@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PGP",
+    "GBG",
+    "PGP"
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "G": "minecraft:glass",
+    "B": "minecraft:packed_ice"
+  },
+  "result": {
+    "id": "nexusindustries:coolant_cell",
+    "count": 1
+  }
+}

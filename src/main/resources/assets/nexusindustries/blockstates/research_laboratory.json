@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/research_laboratory"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/research_laboratory",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/research_laboratory",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/research_laboratory",
+      "y": 270
+    }
+  }
+}

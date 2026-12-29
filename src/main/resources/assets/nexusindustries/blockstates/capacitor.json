@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/capacitor"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/capacitor",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/capacitor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/capacitor",
+      "y": 270
+    }
+  }
+}

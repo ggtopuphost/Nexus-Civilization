@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TBT",
+    "ACA",
+    "TBT"
+  ],
+  "key": {
+    "T": "nexusindustries:titanium_ingot",
+    "B": "nexusindustries:battery",
+    "A": "nexusindustries:advanced_circuit",
+    "C": "nexusindustries:capacitor"
+  },
+  "result": {
+    "id": "nexusindustries:advanced_battery",
+    "count": 1
+  }
+}

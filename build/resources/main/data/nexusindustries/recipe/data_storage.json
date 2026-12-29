@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QSQ",
+    "SCS",
+    "QSQ"
+  ],
+  "key": {
+    "Q": "minecraft:quartz",
+    "S": "nexusindustries:steel_plate",
+    "C": "nexusindustries:basic_circuit"
+  },
+  "result": {
+    "id": "nexusindustries:data_storage",
+    "count": 1
+  }
+}

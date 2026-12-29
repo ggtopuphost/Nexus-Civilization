@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/dyson_receiver"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/dyson_receiver",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/dyson_receiver",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/dyson_receiver",
+      "y": 270
+    }
+  }
+}

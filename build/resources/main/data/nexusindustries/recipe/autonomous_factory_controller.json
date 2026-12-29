@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AIA",
+    "FGF",
+    "TTT"
+  ],
+  "key": {
+    "A": "nexusindustries:ai_core",
+    "I": "nexusindustries:industrial_computer",
+    "F": "nexusindustries:factory_controller",
+    "G": "nexusindustries:network_router",
+    "T": "nexusindustries:titanium_ingot"
+  },
+  "result": {
+    "id": "nexusindustries:autonomous_factory_controller",
+    "count": 1
+  }
+}

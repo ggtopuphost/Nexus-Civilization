@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "BCB",
+    "PPP"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "B": "minecraft:bookshelf",
+    "C": "nexusindustries:basic_circuit",
+    "P": "nexusindustries:steel_plate"
+  },
+  "result": {
+    "id": "nexusindustries:research_laboratory",
+    "count": 1
+  }
+}

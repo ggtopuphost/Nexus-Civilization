@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GQG",
+    "NCN",
+    "TTT"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "Q": "nexusindustries:quantum_chip",
+    "N": "nexusindustries:nano_circuit",
+    "C": "nexusindustries:superconductor",
+    "T": "nexusindustries:titanium_ingot"
+  },
+  "result": {
+    "id": "nexusindustries:space_solar_array",
+    "count": 1
+  }
+}

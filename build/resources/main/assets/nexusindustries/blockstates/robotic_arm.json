@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/robotic_arm"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/robotic_arm",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/robotic_arm",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/robotic_arm",
+      "y": 270
+    }
+  }
+}

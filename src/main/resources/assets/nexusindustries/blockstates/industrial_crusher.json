@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/industrial_crusher"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/industrial_crusher",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/industrial_crusher",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/industrial_crusher",
+      "y": 270
+    }
+  }
+}

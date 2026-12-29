@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/industrial_computer_top",
+    "front": "nexusindustries:block/industrial_computer_front",
+    "side": "nexusindustries:block/industrial_computer"
+  }
+}

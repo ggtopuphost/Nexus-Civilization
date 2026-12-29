@@ -1,0 +1,44 @@
+{
+	"schemaVersion": 1,
+	"id": "nexusindustries",
+	"version": "1.0.0+mc26.2",
+	"name": "NEXUS INDUSTRIES X",
+	"description": "Ultimate technology and industrial civilization mod. Mechanical rotational networks, electrical grids, automation, computers, robotics, advanced energy, research, quantum engineering, space infrastructure, Creator Engine blueprints, and the inventory-integrated NEXUS Field Manual.",
+	"authors": [
+		"NEXUS Engineering Team"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/nexus-industries-x",
+		"sources": "https://github.com/nexus-industries/nexus-industries-x"
+	},
+	"license": "MIT",
+	"icon": "assets/nexusindustries/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.nexusindustries.x.NexusIndustriesX"
+		],
+		"client": [
+			"com.nexusindustries.x.client.NexusIndustriesXClient"
+		]
+	},
+	"mixins": [
+		"nexusindustries.mixins.json",
+		{
+			"config": "nexusindustries.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"custom": {
+		"nexus:tagline": "BUILD. AUTOMATE. INNOVATE. TRANSCEND.",
+		"modmenu": {
+			"links": {}
+		}
+	}
+}

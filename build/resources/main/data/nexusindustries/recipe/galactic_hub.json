@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SNS",
+    "QAQ",
+    "SRS"
+  ],
+  "key": {
+    "S": "nexusindustries:superconductor",
+    "N": "nexusindustries:network_router",
+    "Q": "nexusindustries:quantum_chip",
+    "A": "nexusindustries:ai_core",
+    "R": "nexusindustries:galactic_relay"
+  },
+  "result": {
+    "id": "nexusindustries:galactic_hub",
+    "count": 1
+  }
+}

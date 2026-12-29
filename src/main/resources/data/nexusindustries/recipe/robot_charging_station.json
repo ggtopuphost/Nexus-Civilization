@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "ABA",
+    "TTT"
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "C": "nexusindustries:copper_coil",
+    "A": "nexusindustries:advanced_circuit",
+    "B": "nexusindustries:advanced_battery",
+    "T": "nexusindustries:titanium_ingot"
+  },
+  "result": {
+    "id": "nexusindustries:robot_charging_station",
+    "count": 1
+  }
+}

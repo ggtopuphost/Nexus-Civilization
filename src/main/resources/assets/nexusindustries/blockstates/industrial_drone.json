@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/industrial_drone"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/industrial_drone",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/industrial_drone",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/industrial_drone",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "CMC",
+    " P "
+  ],
+  "key": {
+    "G": "nexusindustries:small_gear",
+    "C": "minecraft:copper_ingot",
+    "M": "nexusindustries:machine_casing",
+    "P": "nexusindustries:fluid_tank"
+  },
+  "result": {
+    "id": "nexusindustries:industrial_mixer",
+    "count": 1
+  }
+}

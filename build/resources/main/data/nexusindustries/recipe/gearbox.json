@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GCG",
+    " G "
+  ],
+  "key": {
+    "G": "nexusindustries:small_gear",
+    "C": "nexusindustries:machine_casing"
+  },
+  "result": {
+    "id": "nexusindustries:gearbox",
+    "count": 1
+  }
+}

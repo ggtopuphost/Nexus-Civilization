@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IPI",
+    "PSP",
+    "IPI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "P": "nexusindustries:steel_plate",
+    "S": "nexusindustries:small_gear"
+  },
+  "result": {
+    "id": "nexusindustries:large_gear",
+    "count": 1
+  }
+}

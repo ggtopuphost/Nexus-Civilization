@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/mechanical_saw_top",
+    "front": "nexusindustries:block/mechanical_saw_front",
+    "side": "nexusindustries:block/mechanical_saw"
+  }
+}

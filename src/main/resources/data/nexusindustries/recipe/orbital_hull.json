@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TPT",
+    "PCP",
+    "TPT"
+  ],
+  "key": {
+    "T": "nexusindustries:titanium_ingot",
+    "P": "nexusindustries:steel_plate",
+    "C": "nexusindustries:carbon_composite"
+  },
+  "result": {
+    "id": "nexusindustries:orbital_hull",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DAD",
+    "CMC",
+    "PPP"
+  ],
+  "key": {
+    "D": "nexusindustries:digital_display",
+    "A": "nexusindustries:advanced_circuit",
+    "C": "nexusindustries:basic_circuit",
+    "M": "nexusindustries:machine_casing",
+    "P": "nexusindustries:steel_plate"
+  },
+  "result": {
+    "id": "nexusindustries:robot_controller",
+    "count": 1
+  }
+}

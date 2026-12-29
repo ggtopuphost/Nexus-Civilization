@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/dyson_receiver_top",
+    "front": "nexusindustries:block/dyson_receiver_front",
+    "side": "nexusindustries:block/dyson_receiver"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DND",
+    "QMQ",
+    "TTT"
+  ],
+  "key": {
+    "D": "nexusindustries:digital_display",
+    "N": "nexusindustries:nano_circuit",
+    "Q": "nexusindustries:quantum_chip",
+    "M": "nexusindustries:advanced_computer",
+    "T": "nexusindustries:titanium_ingot"
+  },
+  "result": {
+    "id": "nexusindustries:navigation_computer",
+    "count": 1
+  }
+}

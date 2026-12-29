@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RCR",
+    "IMI",
+    "RCR"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "C": "nexusindustries:basic_circuit",
+    "I": "nexusindustries:steel_ingot",
+    "M": "nexusindustries:machine_casing"
+  },
+  "result": {
+    "id": "nexusindustries:power_controller",
+    "count": 1
+  }
+}

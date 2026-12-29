@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IRI",
+    "PLP",
+    "ICI"
+  ],
+  "key": {
+    "I": "nexusindustries:steel_ingot",
+    "R": "minecraft:redstone",
+    "P": "nexusindustries:steel_plate",
+    "L": "minecraft:lever",
+    "C": "nexusindustries:copper_cable"
+  },
+  "result": {
+    "id": "nexusindustries:circuit_breaker",
+    "count": 1
+  }
+}

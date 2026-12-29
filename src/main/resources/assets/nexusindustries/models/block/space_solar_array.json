@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/space_solar_array_top",
+    "front": "nexusindustries:block/space_solar_array_front",
+    "side": "nexusindustries:block/space_solar_array"
+  }
+}

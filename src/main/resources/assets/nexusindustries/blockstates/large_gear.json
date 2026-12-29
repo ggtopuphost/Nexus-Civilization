@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/large_gear"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/large_gear",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/large_gear",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/large_gear",
+      "y": 270
+    }
+  }
+}

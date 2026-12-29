@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/mechanical_saw"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/mechanical_saw",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/mechanical_saw",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/mechanical_saw",
+      "y": 270
+    }
+  }
+}

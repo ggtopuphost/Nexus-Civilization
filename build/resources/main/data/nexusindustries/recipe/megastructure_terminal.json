@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SAS",
+    "QEQ",
+    "TTT"
+  ],
+  "key": {
+    "S": "nexusindustries:superconductor",
+    "A": "nexusindustries:ai_core",
+    "Q": "nexusindustries:quantum_chip",
+    "E": "nexusindustries:energy_storage_facility",
+    "T": "nexusindustries:titanium_ingot"
+  },
+  "result": {
+    "id": "nexusindustries:megastructure_terminal",
+    "count": 1
+  }
+}

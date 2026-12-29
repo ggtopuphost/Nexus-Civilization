@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "GMG",
+    "RCR"
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "C": "nexusindustries:basic_circuit",
+    "G": "nexusindustries:large_gear",
+    "M": "nexusindustries:machine_casing",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "nexusindustries:industrial_assembler",
+    "count": 1
+  }
+}

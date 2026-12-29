@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/ai_core"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/ai_core",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/ai_core",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/ai_core",
+      "y": 270
+    }
+  }
+}

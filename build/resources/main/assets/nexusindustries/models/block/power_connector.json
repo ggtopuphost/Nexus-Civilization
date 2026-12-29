@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/power_connector_top",
+    "front": "nexusindustries:block/power_connector_front",
+    "side": "nexusindustries:block/power_connector"
+  }
+}

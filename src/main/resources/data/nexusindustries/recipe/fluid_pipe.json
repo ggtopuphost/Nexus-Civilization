@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BGB",
+    "   ",
+    "BGB"
+  ],
+  "key": {
+    "B": "nexusindustries:bronze_ingot",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "nexusindustries:fluid_pipe",
+    "count": 1
+  }
+}

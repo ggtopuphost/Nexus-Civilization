@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "nexusindustries:digital_display"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "nexusindustries:blocks/digital_display"
+}

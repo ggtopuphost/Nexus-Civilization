@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/mechanical_elevator_top",
+    "front": "nexusindustries:block/mechanical_elevator_front",
+    "side": "nexusindustries:block/mechanical_elevator"
+  }
+}

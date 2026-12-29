@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/transport_robot_top",
+    "front": "nexusindustries:block/transport_robot_front",
+    "side": "nexusindustries:block/transport_robot"
+  }
+}

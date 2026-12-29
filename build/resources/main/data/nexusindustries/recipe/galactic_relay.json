@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SNS",
+    "QMQ",
+    "TCT"
+  ],
+  "key": {
+    "S": "nexusindustries:superconductor",
+    "N": "nexusindustries:nano_circuit",
+    "Q": "nexusindustries:quantum_chip",
+    "M": "nexusindustries:network_router",
+    "T": "nexusindustries:titanium_ingot",
+    "C": "nexusindustries:antimatter_cell"
+  },
+  "result": {
+    "id": "nexusindustries:galactic_relay",
+    "count": 1
+  }
+}

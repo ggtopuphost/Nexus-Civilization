@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/scientific_analyzer_top",
+    "front": "nexusindustries:block/scientific_analyzer_front",
+    "side": "nexusindustries:block/scientific_analyzer"
+  }
+}

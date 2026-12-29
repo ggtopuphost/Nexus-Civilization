@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "RRR",
+    "SSS"
+  ],
+  "key": {
+    "R": "minecraft:dried_kelp",
+    "S": "nexusindustries:steel_ingot"
+  },
+  "result": {
+    "id": "nexusindustries:mechanical_conveyor",
+    "count": 1
+  }
+}

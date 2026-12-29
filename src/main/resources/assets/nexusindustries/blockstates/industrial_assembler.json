@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/industrial_assembler"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/industrial_assembler",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/industrial_assembler",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/industrial_assembler",
+      "y": 270
+    }
+  }
+}

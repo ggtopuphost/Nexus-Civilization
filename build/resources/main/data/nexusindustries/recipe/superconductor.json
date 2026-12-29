@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TCT",
+    "CRC",
+    "TCT"
+  ],
+  "key": {
+    "T": "nexusindustries:titanium_ingot",
+    "C": "nexusindustries:carbon_composite",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "nexusindustries:superconductor",
+    "count": 2
+  }
+}

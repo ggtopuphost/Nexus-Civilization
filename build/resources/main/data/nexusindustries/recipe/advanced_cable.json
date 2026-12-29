@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TCT",
+    "CRC",
+    "TCT"
+  ],
+  "key": {
+    "T": "nexusindustries:titanium_ingot",
+    "C": "nexusindustries:insulated_cable",
+    "R": "nexusindustries:advanced_circuit"
+  },
+  "result": {
+    "id": "nexusindustries:advanced_cable",
+    "count": 1
+  }
+}

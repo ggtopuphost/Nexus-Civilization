@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GPG",
+    "SCS",
+    "GPG"
+  ],
+  "key": {
+    "G": "nexusindustries:large_gear",
+    "P": "nexusindustries:steel_plate",
+    "C": "nexusindustries:machine_casing",
+    "S": "nexusindustries:mechanical_shaft"
+  },
+  "result": {
+    "id": "nexusindustries:industrial_crusher",
+    "count": 1
+  }
+}

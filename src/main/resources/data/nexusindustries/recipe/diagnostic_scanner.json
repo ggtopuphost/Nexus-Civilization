@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "RCR",
+    " S "
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "R": "minecraft:redstone",
+    "C": "nexusindustries:basic_circuit",
+    "S": "nexusindustries:steel_plate"
+  },
+  "result": {
+    "id": "nexusindustries:diagnostic_scanner",
+    "count": 1
+  }
+}

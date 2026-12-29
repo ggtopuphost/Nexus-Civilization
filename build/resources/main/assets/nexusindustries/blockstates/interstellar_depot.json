@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/interstellar_depot"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/interstellar_depot",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/interstellar_depot",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/interstellar_depot",
+      "y": 270
+    }
+  }
+}

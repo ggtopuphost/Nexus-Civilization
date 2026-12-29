@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SNS",
+    "QGQ",
+    "SAS"
+  ],
+  "key": {
+    "S": "nexusindustries:superconductor",
+    "N": "nexusindustries:nano_circuit",
+    "Q": "nexusindustries:quantum_chip",
+    "G": "nexusindustries:gravity_stabilizer",
+    "A": "nexusindustries:advanced_battery"
+  },
+  "result": {
+    "id": "nexusindustries:planetary_shield",
+    "count": 1
+  }
+}

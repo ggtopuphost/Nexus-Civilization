@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IHI",
+    "CRC",
+    "IHI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "H": "minecraft:hopper",
+    "C": "nexusindustries:basic_circuit",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "nexusindustries:item_filter",
+    "count": 1
+  }
+}

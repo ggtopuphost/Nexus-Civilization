@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "ABA",
+    "P P"
+  ],
+  "key": {
+    "P": "nexusindustries:titanium_plate",
+    "A": "nexusindustries:advanced_circuit",
+    "B": "nexusindustries:machine_casing"
+  },
+  "result": {
+    "id": "nexusindustries:robot_chassis",
+    "count": 1
+  }
+}

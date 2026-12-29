@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/nanotech_fabricator_top",
+    "front": "nexusindustries:block/nanotech_fabricator_front",
+    "side": "nexusindustries:block/nanotech_fabricator"
+  }
+}

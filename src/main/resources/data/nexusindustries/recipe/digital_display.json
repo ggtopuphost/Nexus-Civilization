@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GLG",
+    "PCP"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "L": "minecraft:glowstone_dust",
+    "P": "nexusindustries:steel_plate",
+    "C": "nexusindustries:basic_circuit"
+  },
+  "result": {
+    "id": "nexusindustries:digital_display",
+    "count": 1
+  }
+}

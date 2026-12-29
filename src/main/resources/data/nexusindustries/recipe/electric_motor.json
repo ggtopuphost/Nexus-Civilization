@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PBP",
+    "SMS",
+    "PCP"
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "B": "nexusindustries:copper_coil",
+    "S": "nexusindustries:mechanical_shaft",
+    "M": "nexusindustries:machine_casing",
+    "C": "nexusindustries:basic_circuit"
+  },
+  "result": {
+    "id": "nexusindustries:electric_motor",
+    "count": 1
+  }
+}

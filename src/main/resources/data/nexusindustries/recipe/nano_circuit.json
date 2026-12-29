@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TAT",
+    "SCS",
+    "TAT"
+  ],
+  "key": {
+    "T": "nexusindustries:titanium_plate",
+    "A": "nexusindustries:advanced_circuit",
+    "S": "nexusindustries:carbon_composite",
+    "C": "nexusindustries:superconductor"
+  },
+  "result": {
+    "id": "nexusindustries:nano_circuit",
+    "count": 2
+  }
+}

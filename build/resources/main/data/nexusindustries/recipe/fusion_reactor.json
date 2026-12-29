@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SCS",
+    "DFD",
+    "SAS"
+  ],
+  "key": {
+    "S": "nexusindustries:superconductor",
+    "C": "nexusindustries:advanced_circuit",
+    "D": "nexusindustries:titanium_ingot",
+    "F": "nexusindustries:high_energy_generator",
+    "A": "nexusindustries:energy_storage_facility"
+  },
+  "result": {
+    "id": "nexusindustries:fusion_reactor",
+    "count": 1
+  }
+}

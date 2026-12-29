@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CSC",
+    "SSS",
+    "CSC"
+  ],
+  "key": {
+    "C": "minecraft:coal",
+    "S": "nexusindustries:steel_ingot"
+  },
+  "result": {
+    "id": "nexusindustries:carbon_composite",
+    "count": 2
+  }
+}

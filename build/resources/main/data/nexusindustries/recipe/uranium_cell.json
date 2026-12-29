@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IUI",
+    "IUI",
+    "IUI"
+  ],
+  "key": {
+    "I": "nexusindustries:steel_plate",
+    "U": "minecraft:emerald"
+  },
+  "result": {
+    "id": "nexusindustries:uranium_cell",
+    "count": 1
+  }
+}

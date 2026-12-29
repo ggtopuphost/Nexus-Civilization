@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/network_router"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/network_router",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/network_router",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/network_router",
+      "y": 270
+    }
+  }
+}

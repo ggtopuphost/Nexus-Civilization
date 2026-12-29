@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "GSG",
+    " C "
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "G": "nexusindustries:small_gear",
+    "S": "nexusindustries:mechanical_shaft",
+    "C": "nexusindustries:machine_casing"
+  },
+  "result": {
+    "id": "nexusindustries:mechanical_saw",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " R ",
+    "SCS",
+    "   "
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "S": "nexusindustries:mechanical_shaft",
+    "C": "nexusindustries:machine_casing"
+  },
+  "result": {
+    "id": "nexusindustries:clutch",
+    "count": 1
+  }
+}

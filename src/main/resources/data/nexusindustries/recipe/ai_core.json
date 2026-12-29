@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TAT",
+    "QMQ",
+    "TDT"
+  ],
+  "key": {
+    "T": "nexusindustries:titanium_ingot",
+    "A": "nexusindustries:advanced_circuit",
+    "Q": "nexusindustries:quantum_chip",
+    "M": "nexusindustries:advanced_computer",
+    "D": "nexusindustries:data_storage"
+  },
+  "result": {
+    "id": "nexusindustries:ai_core",
+    "count": 1
+  }
+}

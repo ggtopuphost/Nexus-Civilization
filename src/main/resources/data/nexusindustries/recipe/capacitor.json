@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "RCR",
+    "PPP"
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "C": "nexusindustries:copper_coil",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "nexusindustries:capacitor",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ACA",
+    "RMR",
+    "PSP"
+  ],
+  "key": {
+    "A": "nexusindustries:advanced_circuit",
+    "C": "nexusindustries:basic_circuit",
+    "R": "minecraft:redstone",
+    "M": "nexusindustries:machine_casing",
+    "P": "nexusindustries:steel_plate",
+    "S": "nexusindustries:data_storage"
+  },
+  "result": {
+    "id": "nexusindustries:programmable_controller",
+    "count": 1
+  }
+}

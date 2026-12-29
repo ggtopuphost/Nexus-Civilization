@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PGP",
+    "G G",
+    "PGP"
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "nexusindustries:fluid_tank",
+    "count": 1
+  }
+}

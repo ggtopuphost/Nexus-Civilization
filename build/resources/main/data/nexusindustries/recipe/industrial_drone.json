@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G G",
+    "ARA",
+    " B "
+  ],
+  "key": {
+    "G": "nexusindustries:large_gear",
+    "A": "nexusindustries:advanced_circuit",
+    "R": "nexusindustries:robot_chassis",
+    "B": "nexusindustries:battery"
+  },
+  "result": {
+    "id": "nexusindustries:industrial_drone",
+    "count": 1
+  }
+}

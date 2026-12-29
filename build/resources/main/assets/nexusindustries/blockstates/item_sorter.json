@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/item_sorter"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/item_sorter",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/item_sorter",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/item_sorter",
+      "y": 270
+    }
+  }
+}

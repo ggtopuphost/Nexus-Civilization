@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CRC",
+    "SMS",
+    "CBC"
+  ],
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "R": "minecraft:redstone",
+    "S": "nexusindustries:mechanical_shaft",
+    "M": "nexusindustries:machine_casing",
+    "B": "nexusindustries:copper_coil"
+  },
+  "result": {
+    "id": "nexusindustries:mechanical_generator",
+    "count": 1
+  }
+}

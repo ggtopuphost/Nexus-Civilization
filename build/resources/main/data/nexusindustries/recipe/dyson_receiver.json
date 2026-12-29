@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SXS",
+    "QEQ",
+    "SAS"
+  ],
+  "key": {
+    "S": "nexusindustries:superconductor",
+    "X": "nexusindustries:space_solar_array",
+    "Q": "nexusindustries:quantum_chip",
+    "E": "nexusindustries:energy_storage_facility",
+    "A": "nexusindustries:antimatter_cell"
+  },
+  "result": {
+    "id": "nexusindustries:dyson_receiver",
+    "count": 1
+  }
+}

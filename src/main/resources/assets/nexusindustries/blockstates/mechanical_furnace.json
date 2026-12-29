@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/mechanical_furnace"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/mechanical_furnace",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/mechanical_furnace",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/mechanical_furnace",
+      "y": 270
+    }
+  }
+}

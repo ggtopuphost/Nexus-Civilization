@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "ICI",
+    "III"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "I": "nexusindustries:steel_plate",
+    "C": "nexusindustries:basic_circuit"
+  },
+  "result": {
+    "id": "nexusindustries:creator_tablet",
+    "count": 1
+  }
+}

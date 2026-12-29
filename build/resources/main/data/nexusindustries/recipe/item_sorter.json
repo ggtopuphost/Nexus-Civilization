@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PHP",
+    "RCR",
+    "PPP"
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "H": "minecraft:hopper",
+    "R": "minecraft:redstone",
+    "C": "nexusindustries:basic_circuit"
+  },
+  "result": {
+    "id": "nexusindustries:item_sorter",
+    "count": 1
+  }
+}

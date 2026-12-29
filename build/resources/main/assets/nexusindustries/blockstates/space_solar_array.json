@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/space_solar_array"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/space_solar_array",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/space_solar_array",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/space_solar_array",
+      "y": 270
+    }
+  }
+}

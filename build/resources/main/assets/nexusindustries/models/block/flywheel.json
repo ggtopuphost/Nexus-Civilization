@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/flywheel_top",
+    "front": "nexusindustries:block/flywheel_front",
+    "side": "nexusindustries:block/flywheel"
+  }
+}

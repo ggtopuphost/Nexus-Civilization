@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "nexusindustries:uranium_ore",
+  "result": {
+    "id": "nexusindustries:uranium_cell"
+  },
+  "experience": 0.7,
+  "cookingtime": 160
+}

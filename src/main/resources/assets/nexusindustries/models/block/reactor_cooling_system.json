@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/reactor_cooling_system_top",
+    "front": "nexusindustries:block/reactor_cooling_system_front",
+    "side": "nexusindustries:block/reactor_cooling_system"
+  }
+}

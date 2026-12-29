@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BCB",
+    "IMI",
+    "BCB"
+  ],
+  "key": {
+    "B": "nexusindustries:copper_coil",
+    "C": "nexusindustries:basic_circuit",
+    "I": "nexusindustries:steel_ingot",
+    "M": "nexusindustries:machine_casing"
+  },
+  "result": {
+    "id": "nexusindustries:transformer",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/advanced_material_processor_top",
+    "front": "nexusindustries:block/advanced_material_processor_front",
+    "side": "nexusindustries:block/advanced_material_processor"
+  }
+}

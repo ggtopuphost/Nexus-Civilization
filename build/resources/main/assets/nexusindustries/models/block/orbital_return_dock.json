@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/orbital_return_dock_top",
+    "front": "nexusindustries:block/orbital_return_dock_front",
+    "side": "nexusindustries:block/orbital_return_dock"
+  }
+}

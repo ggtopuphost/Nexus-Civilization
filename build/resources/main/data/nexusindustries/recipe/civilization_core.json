@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SAS",
+    "QCQ",
+    "SMS"
+  ],
+  "key": {
+    "S": "nexusindustries:superconductor",
+    "A": "nexusindustries:antimatter_cell",
+    "Q": "nexusindustries:quantum_processor",
+    "C": "nexusindustries:ai_core",
+    "M": "nexusindustries:megastructure_terminal"
+  },
+  "result": {
+    "id": "nexusindustries:civilization_core",
+    "count": 1
+  }
+}

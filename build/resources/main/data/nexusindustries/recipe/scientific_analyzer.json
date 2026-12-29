@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QGQ",
+    "ACA",
+    "TTT"
+  ],
+  "key": {
+    "Q": "minecraft:quartz",
+    "G": "minecraft:glass",
+    "A": "nexusindustries:advanced_circuit",
+    "C": "nexusindustries:machine_casing",
+    "T": "nexusindustries:titanium_ingot"
+  },
+  "result": {
+    "id": "nexusindustries:scientific_analyzer",
+    "count": 1
+  }
+}

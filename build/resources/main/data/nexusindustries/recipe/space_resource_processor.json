@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TCT",
+    "QMQ",
+    "SAS"
+  ],
+  "key": {
+    "T": "nexusindustries:titanium_ingot",
+    "C": "nexusindustries:carbon_composite",
+    "Q": "nexusindustries:quantum_chip",
+    "M": "nexusindustries:industrial_crusher",
+    "S": "nexusindustries:superconductor",
+    "A": "nexusindustries:advanced_circuit"
+  },
+  "result": {
+    "id": "nexusindustries:space_resource_processor",
+    "count": 1
+  }
+}

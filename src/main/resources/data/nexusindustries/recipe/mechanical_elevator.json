@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RSR",
+    "RSR",
+    "RGR"
+  ],
+  "key": {
+    "R": "minecraft:dried_kelp",
+    "S": "nexusindustries:steel_ingot",
+    "G": "nexusindustries:small_gear"
+  },
+  "result": {
+    "id": "nexusindustries:mechanical_elevator",
+    "count": 1
+  }
+}

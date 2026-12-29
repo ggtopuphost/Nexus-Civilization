@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/mechanical_conveyor"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/mechanical_conveyor",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/mechanical_conveyor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/mechanical_conveyor",
+      "y": 270
+    }
+  }
+}

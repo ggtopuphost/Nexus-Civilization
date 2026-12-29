@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TUT",
+    "UHU",
+    "TCT"
+  ],
+  "key": {
+    "T": "nexusindustries:titanium_ingot",
+    "U": "nexusindustries:uranium_cell",
+    "H": "nexusindustries:machine_casing",
+    "C": "nexusindustries:circuit_breaker"
+  },
+  "result": {
+    "id": "nexusindustries:high_energy_generator",
+    "count": 1
+  }
+}

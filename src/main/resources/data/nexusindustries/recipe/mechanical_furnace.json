@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "GFG",
+    "SSS"
+  ],
+  "key": {
+    "S": "nexusindustries:steel_ingot",
+    "G": "nexusindustries:small_gear",
+    "F": "minecraft:blast_furnace"
+  },
+  "result": {
+    "id": "nexusindustries:mechanical_furnace",
+    "count": 1
+  }
+}

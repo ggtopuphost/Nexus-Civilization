@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "SCS",
+    " B "
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "S": "nexusindustries:mechanical_shaft",
+    "C": "nexusindustries:machine_casing",
+    "B": "minecraft:iron_block"
+  },
+  "result": {
+    "id": "nexusindustries:mechanical_press",
+    "count": 1
+  }
+}

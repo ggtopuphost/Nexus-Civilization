@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PBP",
+    "SGS",
+    "PBP"
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "B": "minecraft:copper_ingot",
+    "S": "nexusindustries:mechanical_shaft",
+    "G": "minecraft:furnace"
+  },
+  "result": {
+    "id": "nexusindustries:mechanical_motor",
+    "count": 1
+  }
+}

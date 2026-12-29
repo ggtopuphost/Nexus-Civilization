@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/megastructure_terminal"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/megastructure_terminal",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/megastructure_terminal",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/megastructure_terminal",
+      "y": 270
+    }
+  }
+}

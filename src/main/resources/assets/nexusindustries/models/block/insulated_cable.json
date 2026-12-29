@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/insulated_cable_top",
+    "front": "nexusindustries:block/insulated_cable_front",
+    "side": "nexusindustries:block/insulated_cable"
+  }
+}

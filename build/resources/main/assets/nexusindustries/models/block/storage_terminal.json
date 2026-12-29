@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/storage_terminal_top",
+    "front": "nexusindustries:block/storage_terminal_front",
+    "side": "nexusindustries:block/storage_terminal"
+  }
+}

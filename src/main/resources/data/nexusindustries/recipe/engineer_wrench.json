@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    " SS",
+    "I  "
+  ],
+  "key": {
+    "S": "nexusindustries:steel_ingot",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "nexusindustries:engineer_wrench",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/sensor"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/sensor",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/sensor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/sensor",
+      "y": 270
+    }
+  }
+}

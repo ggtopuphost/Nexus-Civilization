@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/fluid_pipe"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/fluid_pipe",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/fluid_pipe",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/fluid_pipe",
+      "y": 270
+    }
+  }
+}

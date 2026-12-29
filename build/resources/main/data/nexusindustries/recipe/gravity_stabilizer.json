@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TQT",
+    "SFS",
+    "TCT"
+  ],
+  "key": {
+    "T": "nexusindustries:titanium_ingot",
+    "Q": "nexusindustries:quantum_chip",
+    "S": "nexusindustries:superconductor",
+    "F": "minecraft:feather",
+    "C": "nexusindustries:capacitor"
+  },
+  "result": {
+    "id": "nexusindustries:gravity_stabilizer",
+    "count": 1
+  }
+}

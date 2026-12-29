@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/robot_controller_top",
+    "front": "nexusindustries:block/robot_controller_front",
+    "side": "nexusindustries:block/robot_controller"
+  }
+}

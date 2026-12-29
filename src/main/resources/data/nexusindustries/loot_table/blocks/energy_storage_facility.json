@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "nexusindustries:energy_storage_facility"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "nexusindustries:blocks/energy_storage_facility"
+}

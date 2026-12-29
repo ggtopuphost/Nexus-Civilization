@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DMD",
+    "ARA",
+    "PBP"
+  ],
+  "key": {
+    "D": "nexusindustries:mechanical_drill",
+    "M": "nexusindustries:electric_motor",
+    "A": "nexusindustries:advanced_circuit",
+    "R": "nexusindustries:robot_chassis",
+    "P": "nexusindustries:titanium_ingot",
+    "B": "nexusindustries:battery"
+  },
+  "result": {
+    "id": "nexusindustries:mining_robot",
+    "count": 1
+  }
+}

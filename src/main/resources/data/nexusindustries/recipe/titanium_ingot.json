@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "SIQ",
+    "   "
+  ],
+  "key": {
+    "S": "nexusindustries:steel_ingot",
+    "I": "minecraft:iron_ingot",
+    "Q": "minecraft:quartz"
+  },
+  "result": {
+    "id": "nexusindustries:titanium_ingot",
+    "count": 1
+  }
+}

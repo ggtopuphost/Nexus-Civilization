@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/space_resource_processor"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/space_resource_processor",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/space_resource_processor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/space_resource_processor",
+      "y": 270
+    }
+  }
+}

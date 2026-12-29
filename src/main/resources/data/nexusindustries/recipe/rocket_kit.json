@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " H ",
+    "HNH",
+    " T "
+  ],
+  "key": {
+    "H": "nexusindustries:rocket_hull",
+    "N": "nexusindustries:navigation_computer",
+    "T": "nexusindustries:thruster_module"
+  },
+  "result": {
+    "id": "nexusindustries:rocket_kit",
+    "count": 1
+  }
+}

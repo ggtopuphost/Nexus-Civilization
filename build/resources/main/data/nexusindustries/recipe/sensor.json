@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " Q ",
+    "GCG",
+    " R "
+  ],
+  "key": {
+    "Q": "minecraft:quartz",
+    "G": "minecraft:glass",
+    "C": "nexusindustries:basic_circuit",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "nexusindustries:sensor",
+    "count": 1
+  }
+}

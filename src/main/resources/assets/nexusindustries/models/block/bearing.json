@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/bearing_top",
+    "front": "nexusindustries:block/bearing_front",
+    "side": "nexusindustries:block/bearing"
+  }
+}

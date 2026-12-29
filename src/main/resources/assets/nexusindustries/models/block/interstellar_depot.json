@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/interstellar_depot_top",
+    "front": "nexusindustries:block/interstellar_depot_front",
+    "side": "nexusindustries:block/interstellar_depot"
+  }
+}

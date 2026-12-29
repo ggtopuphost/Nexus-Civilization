@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SNS",
+    "QEQ",
+    "SCS"
+  ],
+  "key": {
+    "S": "nexusindustries:superconductor",
+    "N": "nexusindustries:nano_circuit",
+    "Q": "nexusindustries:quantum_chip",
+    "E": "nexusindustries:energy_storage_facility",
+    "C": "nexusindustries:circuit_breaker"
+  },
+  "result": {
+    "id": "nexusindustries:antimatter_containment",
+    "count": 1
+  }
+}

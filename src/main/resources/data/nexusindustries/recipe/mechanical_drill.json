@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "ISI",
+    "PCP"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "S": "nexusindustries:steel_ingot",
+    "P": "nexusindustries:steel_plate",
+    "C": "nexusindustries:machine_casing"
+  },
+  "result": {
+    "id": "nexusindustries:mechanical_drill",
+    "count": 1
+  }
+}

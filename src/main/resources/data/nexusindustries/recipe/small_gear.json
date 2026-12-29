@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "ISI",
+    " I "
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "S": "nexusindustries:steel_ingot"
+  },
+  "result": {
+    "id": "nexusindustries:small_gear",
+    "count": 1
+  }
+}

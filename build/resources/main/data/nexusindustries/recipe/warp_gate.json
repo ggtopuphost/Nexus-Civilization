@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SAS",
+    "ENE",
+    "SAS"
+  ],
+  "key": {
+    "S": "nexusindustries:superconductor",
+    "A": "nexusindustries:antimatter_cell",
+    "E": "nexusindustries:energy_storage_facility",
+    "N": "nexusindustries:navigation_computer"
+  },
+  "result": {
+    "id": "nexusindustries:warp_gate",
+    "count": 1
+  }
+}

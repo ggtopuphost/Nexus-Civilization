@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TTT",
+    "AFA",
+    "PCP"
+  ],
+  "key": {
+    "T": "nexusindustries:titanium_ingot",
+    "A": "nexusindustries:advanced_circuit",
+    "F": "minecraft:blast_furnace",
+    "P": "nexusindustries:steel_plate",
+    "C": "nexusindustries:capacitor"
+  },
+  "result": {
+    "id": "nexusindustries:advanced_material_processor",
+    "count": 1
+  }
+}

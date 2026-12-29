@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/planetary_shield"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/planetary_shield",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/planetary_shield",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/planetary_shield",
+      "y": 270
+    }
+  }
+}

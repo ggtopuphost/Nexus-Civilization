@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TTT",
+    "BSB",
+    "TTT"
+  ],
+  "key": {
+    "T": "nexusindustries:titanium_ingot",
+    "B": "nexusindustries:advanced_battery",
+    "S": "nexusindustries:superconductor"
+  },
+  "result": {
+    "id": "nexusindustries:energy_storage_facility",
+    "count": 1
+  }
+}

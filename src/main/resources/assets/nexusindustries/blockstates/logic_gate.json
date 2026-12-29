@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/logic_gate"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/logic_gate",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/logic_gate",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/logic_gate",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/antimatter_containment"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/antimatter_containment",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/antimatter_containment",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/antimatter_containment",
+      "y": 270
+    }
+  }
+}

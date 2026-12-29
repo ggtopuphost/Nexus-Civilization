@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/launch_platform_top",
+    "front": "nexusindustries:block/launch_platform_front",
+    "side": "nexusindustries:block/launch_platform"
+  }
+}

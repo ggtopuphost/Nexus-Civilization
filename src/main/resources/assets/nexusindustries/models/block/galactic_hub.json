@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "nexusindustries:block/galactic_hub_top",
+    "front": "nexusindustries:block/galactic_hub_front",
+    "side": "nexusindustries:block/galactic_hub"
+  }
+}

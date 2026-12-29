@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/mechanical_drill"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/mechanical_drill",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/mechanical_drill",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/mechanical_drill",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PSP",
+    "BFB",
+    "PCP"
+  ],
+  "key": {
+    "P": "nexusindustries:steel_plate",
+    "S": "nexusindustries:copper_coil",
+    "B": "minecraft:iron_ingot",
+    "F": "minecraft:blast_furnace",
+    "C": "nexusindustries:basic_circuit"
+  },
+  "result": {
+    "id": "nexusindustries:electric_generator",
+    "count": 1
+  }
+}

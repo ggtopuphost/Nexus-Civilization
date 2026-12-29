@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RCR",
+    "SPS",
+    "RCR"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "C": "nexusindustries:basic_circuit",
+    "S": "nexusindustries:steel_ingot",
+    "P": "minecraft:repeater"
+  },
+  "result": {
+    "id": "nexusindustries:logic_gate",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TTT",
+    "PCP",
+    "TTT"
+  ],
+  "key": {
+    "T": "nexusindustries:titanium_plate",
+    "P": "nexusindustries:steel_plate",
+    "C": "nexusindustries:carbon_composite"
+  },
+  "result": {
+    "id": "nexusindustries:rocket_hull",
+    "count": 1
+  }
+}

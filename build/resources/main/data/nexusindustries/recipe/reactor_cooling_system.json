@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TBT",
+    "PFP",
+    "TCT"
+  ],
+  "key": {
+    "T": "nexusindustries:titanium_ingot",
+    "B": "minecraft:blue_ice",
+    "P": "nexusindustries:fluid_pipe",
+    "F": "nexusindustries:fluid_tank",
+    "C": "nexusindustries:basic_circuit"
+  },
+  "result": {
+    "id": "nexusindustries:reactor_cooling_system",
+    "count": 1
+  }
+}

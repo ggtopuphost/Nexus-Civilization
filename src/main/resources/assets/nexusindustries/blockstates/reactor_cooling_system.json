@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nexusindustries:block/reactor_cooling_system"
+    },
+    "facing=east": {
+      "model": "nexusindustries:block/reactor_cooling_system",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nexusindustries:block/reactor_cooling_system",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nexusindustries:block/reactor_cooling_system",
+      "y": 270
+    }
+  }
+}

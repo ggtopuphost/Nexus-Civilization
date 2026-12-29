@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "RCR",
+    "PPP"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "R": "minecraft:redstone",
+    "C": "nexusindustries:basic_circuit",
+    "P": "nexusindustries:steel_plate"
+  },
+  "result": {
+    "id": "nexusindustries:energy_monitor",
+    "count": 1
+  }
+}

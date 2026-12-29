@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TTT",
+    "PRP",
+    "PPP"
+  ],
+  "key": {
+    "T": "nexusindustries:titanium_ingot",
+    "P": "nexusindustries:steel_plate",
+    "R": "nexusindustries:thruster_module"
+  },
+  "result": {
+    "id": "nexusindustries:launch_platform",
+    "count": 1
+  }
+}

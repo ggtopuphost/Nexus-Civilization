@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TRT",
+    "AMA",
+    "PFP"
+  ],
+  "key": {
+    "T": "nexusindustries:titanium_ingot",
+    "R": "nexusindustries:rocket_hull",
+    "A": "nexusindustries:advanced_circuit",
+    "M": "nexusindustries:industrial_assembler",
+    "P": "nexusindustries:steel_plate",
+    "F": "nexusindustries:thruster_module"
+  },
+  "result": {
+    "id": "nexusindustries:rocket_assembler",
+    "count": 1
+  }
+}

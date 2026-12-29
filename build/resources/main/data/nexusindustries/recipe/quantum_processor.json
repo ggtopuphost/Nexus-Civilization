@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SQS",
+    "QCQ",
+    "TST"
+  ],
+  "key": {
+    "S": "nexusindustries:superconductor",
+    "Q": "nexusindustries:quantum_chip",
+    "C": "nexusindustries:ai_core",
+    "T": "nexusindustries:titanium_ingot"
+  },
+  "result": {
+    "id": "nexusindustries:quantum_processor",
+    "count": 1
+  }
+}

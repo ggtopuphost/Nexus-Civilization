@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "PSP",
+    " I "
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "P": "nexusindustries:bronze_ingot",
+    "S": "nexusindustries:mechanical_shaft"
+  },
+  "result": {
+    "id": "nexusindustries:bearing",
+    "count": 1
+  }
+}
